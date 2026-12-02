@@ -8,7 +8,7 @@ Building **deterministic AI tooling, local runtimes, and web products** — repl
 
 | Project | Description |
 | --- | --- |
-| **[lodsmith](https://github.com/saengha/lodsmith)** | Local, recipe-driven low-poly prop generator for Blender 4.2+. 136 JSON recipes across 18 sets with exact triangle budgets — no cloud mesh API, no arbitrary `bpy` exec. |
+| **[lodsmith](https://github.com/saengha/lodsmith)** | Local, recipe-driven low-poly prop generator for Blender 4.2+ ([v0.1.0](https://github.com/saengha/lodsmith/releases/tag/v0.1.0)). 136 JSON recipes across 18 sets with exact triangle budgets — no cloud mesh API, no arbitrary `bpy` exec. |
 | **[software-control-ir](https://github.com/saengha/software-control-ir)** | Semantic IR for AI-controlled software (`State → Validation → Revision → Recovery`), benchmarked across 360 live runs (incl. live LibreOffice Impress UNO, 20/20 `host_drift` recovery) and a CI-gated 30-task safety eval suite (30/30 pass, 0 safety violations vs. 16/30 and 29 violations on free-exec). [Technical Write-up](https://github.com/saengha/software-control-ir/blob/main/WRITEUP.md) |
 | **[dual-3090-exl3-bench](https://github.com/saengha/dual-3090-exl3-bench)** | Zero-dependency Python inference benchmark harness for custom water-cooled Dual RTX 3090 (2×24 GB) running TabbyAPI (`ExLlamaV3`) — measures TTFT, decode/aggregate TPS, peak VRAM, board power, temperature, and Joules/token across single- and dual-GPU concurrency sweeps. |
 
@@ -16,15 +16,16 @@ Building **deterministic AI tooling, local runtimes, and web products** — repl
 
 #### Open-Source Contributions
 
-| Repository | PR | Merged |
+| Repository | PR | Status |
 | --- | --- | --- |
-| SparcleHQ/bolt-apps | [Run the toolkit test harness on Windows](https://github.com/SparcleHQ/bolt-apps/pull/82) | 2026-11-22 |
-| SparcleHQ/bolt-apps | [Fix Windows path handling, doctor hints, script-template, and leak-scan test](https://github.com/SparcleHQ/bolt-apps/pull/75) | 2026-11-22 |
-| SparcleHQ/bolt-apps | [Add bolt-apps.cmd Windows launcher wrapper](https://github.com/SparcleHQ/bolt-apps/pull/74) | 2026-11-22 |
-| SparcleHQ/bolt-apps | [Add native Windows runner support to check.mjs](https://github.com/SparcleHQ/bolt-apps/pull/72) | 2026-11-22 |
-| SparcleHQ/bolt-apps | [Fix Windows geocode_gate locking, UTF-8 test reads, and USERPROFILE isolation](https://github.com/SparcleHQ/bolt-apps/pull/71) | 2026-11-22 |
-| MCPJam/inspector | [fix(servers): honor Auto-connect switch in the connect hook](https://github.com/MCPJam/inspector/pull/4925) | 2026-09-13 |
-| OSSDrop/OSSDrop | [Add lodsmith](https://github.com/OSSDrop/OSSDrop/pull/33) | 2026-09-10 |
+| hotosm/tasking-manager | [fix(markdown): stop treating a leading hashtag as a heading (#7384)](https://github.com/hotosm/tasking-manager/pull/7384) | In review (prompted maintainer RFC [#7387](https://github.com/hotosm/tasking-manager/pull/7387)) |
+| SparcleHQ/bolt-apps | [Run the toolkit test harness on Windows](https://github.com/SparcleHQ/bolt-apps/pull/82) | Merged (2026-11-22) |
+| SparcleHQ/bolt-apps | [Fix Windows path handling, doctor hints, script-template, and leak-scan test](https://github.com/SparcleHQ/bolt-apps/pull/75) | Merged (2026-11-22) |
+| SparcleHQ/bolt-apps | [Add bolt-apps.cmd Windows launcher wrapper](https://github.com/SparcleHQ/bolt-apps/pull/74) | Merged (2026-11-22) |
+| SparcleHQ/bolt-apps | [Add native Windows runner support to check.mjs](https://github.com/SparcleHQ/bolt-apps/pull/72) | Merged (2026-11-22) |
+| SparcleHQ/bolt-apps | [Fix Windows geocode_gate locking, UTF-8 test reads, and USERPROFILE isolation](https://github.com/SparcleHQ/bolt-apps/pull/71) | Merged (2026-11-22) |
+| MCPJam/inspector | [fix(servers): honor Auto-connect switch in the connect hook](https://github.com/MCPJam/inspector/pull/4925) | Merged (2026-09-13) |
+| OSSDrop/OSSDrop | [Add lodsmith](https://github.com/OSSDrop/OSSDrop/pull/33) | Merged (2026-09-10) |
 
 ---
 
