@@ -18,6 +18,7 @@ Building **deterministic AI tooling, local runtimes, and web products** — repl
 
 | Repository | PR | Status |
 | --- | --- | --- |
+| nightscout/cgm-remote-monitor | [fix(logging): write the socket log prefixes plain when stdout has no colour (#8917)](https://github.com/nightscout/cgm-remote-monitor/pull/8917) | Merged (2026-12-18) |
 | hotosm/tasking-manager | [fix(markdown): stop treating a leading hashtag as a heading (#7384)](https://github.com/hotosm/tasking-manager/pull/7384) | In review (prompted maintainer RFC [#7387](https://github.com/hotosm/tasking-manager/pull/7387)) |
 | SparcleHQ/bolt-apps | [Run the toolkit test harness on Windows](https://github.com/SparcleHQ/bolt-apps/pull/82) | Merged (2026-11-22) |
 | SparcleHQ/bolt-apps | [Fix Windows path handling, doctor hints, script-template, and leak-scan test](https://github.com/SparcleHQ/bolt-apps/pull/75) | Merged (2026-11-22) |
