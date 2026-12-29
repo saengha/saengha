@@ -34,3 +34,9 @@ Building **deterministic AI tooling, local runtimes, and web products** — repl
 
 [geardel.com](https://geardel.com) — web games & interactive collection (VirusLab)  
 [qwen3-vl-2b-finetuned-korean-game-ui-ocr](https://huggingface.co/saengha/qwen3-vl-2b-finetuned-korean-game-ui-ocr) — Qwen3-VL 2B fine-tuned for Korean game UI OCR
+
+---
+
+#### Certifications
+
+- Gemini Certified University Student — Google for Education (Dec 2026 – Dec 2029)
