@@ -40,3 +40,4 @@ Building **deterministic AI tooling, local runtimes, and web products** — repl
 #### Certifications
 
 - Gemini Certified University Student — Google for Education (Dec 2026 – Dec 2029)
+- **Claude Academy** (Anthropic): [Claude 101](https://academy.claude.com/badges/6c44b137-3569-4bda-b6f8-0fea0637ab90), [Claude Code 101](https://academy.claude.com/badges/546efb0e-ee95-4311-b9b5-072ad8984bfa), [Introduction to Claude Cowork](https://academy.claude.com/badges/bda62669-72d2-46ec-9315-f2a44f6d027d) (Jan 2027)
